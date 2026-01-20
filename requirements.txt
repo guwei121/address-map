@@ -1,0 +1,17 @@
+# 数据处理
+pandas>=2.0.0
+openpyxl>=3.1.0
+
+# 地址解析（新增）
+cpca>=0.5.0
+
+# 地理编码
+geopy>=2.4.0
+
+# 地图可视化
+folium>=0.15.0
+
+# 测试框架
+pytest>=7.4.0
+pytest-cov>=4.1.0
+hypothesis>=6.90.0

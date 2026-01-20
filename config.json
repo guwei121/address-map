@@ -1,0 +1,60 @@
+{
+    "geocoding": {
+        "services": [
+            {
+                "name": "amap",
+                "api_key": "YOUR_AMAP_API_KEY_HERE",
+                "enabled": true,
+                "priority": 1,
+                "timeout": 10,
+                "retry_attempts": 3
+            },
+            {
+                "name": "baidu",
+                "api_key": "YOUR_BAIDU_API_KEY_HERE",
+                "secret_key": "YOUR_BAIDU_SECRET_KEY_HERE",
+                "enabled": false,
+                "priority": 2,
+                "timeout": 10,
+                "retry_attempts": 3
+            }
+        ],
+        "output_coord_system": "GCJ-02",
+        "batch_size": 100,
+        "rate_limit_per_second": 3
+    },
+    "address_standardization": {
+        "simplification_level": "moderate"
+    },
+    "cache": {
+        "enabled": true,
+        "storage_type": "json",
+        "file_path": "cache/geocode_cache.json",
+        "ttl_days": 30,
+        "max_entries": 10000,
+        "similarity_matching": {
+            "enabled": true,
+            "threshold": 0.9,
+            "algorithm": "levenshtein"
+        }
+    },
+    "excel": {
+        "address_column": "地址",
+        "sheet_name": "test",
+        "skip_empty": true
+    },
+    "heatmap": {
+        "initial_zoom": 12,
+        "radius": 15,
+        "blur": 25,
+        "min_opacity": 0.5
+    },
+    "output": {
+        "excel_path": "output/processed_addresses.xlsx",
+        "map_path": "output/heatmap.html"
+    },
+    "logging": {
+        "level": "INFO",
+        "file": "logs/processing.log"
+    }
+}
