@@ -127,7 +127,8 @@ logs/*.log
 output/*.xlsx
 output/*.html
 cache/*.json
-cache/*.backup
+cache/*.json.backup*
+cache/*.backup*
 .kiro/
 .vscode/
 .idea/

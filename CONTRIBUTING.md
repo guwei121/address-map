@@ -194,7 +194,7 @@ flake8 src/ tests/
 
 1. 继承 `BaseGeocoder` 类
 2. 实现必要的方法
-3. 在 `geocoder_manager.py` 中注册
+3. 在 `src/geocoder_manager.py` 中注册
 4. 添加配置支持
 5. 编写测试
 
